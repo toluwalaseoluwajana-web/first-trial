@@ -1,0 +1,33 @@
+body{
+    margin:0px;
+}
+main{
+    margin-left:20px;
+    margin-right:20px;
+}
+
+
+h2{
+    text-align: center;
+}
+.navbar ul{
+    list-style-type:none;
+    background-color: bisque;
+    padding: 0px;
+    margin: 0px;
+    overflow:hidden;
+}
+.navbar a{
+    color:blue;
+    text-decoration:none;
+    display:block;
+    padding:11px;
+    text-align: center;
+
+}
+.navbar a:hover{
+    background-color: brown;
+}
+.navbar li{
+    float: left;
+}
